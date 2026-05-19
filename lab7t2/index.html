@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <title>Kalkulyator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <input type="number" id="num1">
+  <input type="number" id="num2">
+  <div>
+    <button onclick="hesabla('+')">+</button>
+    <button onclick="hesabla('-')">−</button>
+  </div>
+  <p id="result"></p>
+  <script>
+    function hesabla(op) {
+      const a = document.getElementById("num1").value;
+      const b = document.getElementById("num2").value;
+      if (a === "" || b === "") {
+        document.getElementById("result").innerText = "";
+        return;
+      }
+      const num1 = Number(a);
+      const num2 = Number(b);
+      let cavab = (op === "+") ? num1 + num2 : num1 - num2;
+      document.getElementById("result").innerText = cavab;
+    }
+  </script>
+</body>
+</html>
