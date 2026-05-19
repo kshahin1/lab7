@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <title>Faktorial Hesabı</title>
+</head>
+<body>
+  <script>
+    // Faktorial hesablayan funksiya
+    function faktorial(n) {
+      let hasil = 1;
+      for (let i = 1; i <= n; i++) {
+        hasil *= i;
+      }
+      return hasil;
+    }
+
+    // 8! hesablanır
+    let netice = faktorial(8);
+    console.log("8! =", netice);
+  </script>
+</body>
+</html>
